@@ -1,0 +1,2007 @@
+{
+  "date": "2026-11-30",
+  "topic": "embodied_ai",
+  "crawled_at": "2026-11-30T11:26:04.354275Z",
+  "stats": {
+    "sources": {
+      "huggingface": 100,
+      "arxiv_cs.RO": 162,
+      "arxiv_cs.AI": 350,
+      "arxiv_cs.CV": 350,
+      "arxiv_cs.LG": 315,
+      "arxiv_cs.SY": 0,
+      "arxiv_keyword": 13,
+      "paperswithcode": 0,
+      "alphaxiv": 0
+    },
+    "total_crawled": 1290,
+    "after_dedup": 1010,
+    "window_start": "2026-11-26",
+    "window_candidates": 942,
+    "already_seen": 1,
+    "new_candidates": 941,
+    "selected_papers": 60,
+    "decision_evaluated": 250,
+    "decision_accepted": 173,
+    "missing_published_at": 0,
+    "keyword_matched": 105
+  },
+  "papers": [
+    {
+      "id": "2611.36413",
+      "title": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception",
+      "authors": [
+        "Yiming Ren",
+        "Yichuan Yu",
+        "Aoru Xue",
+        "Yujing Sun",
+        "Zhenxuan Wu"
+      ],
+      "abstract": "Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts. We present POINT, a unified perception-to-action framework that enables reactive humanoid tennis using a single external LiDAR and onboard proprioception. To recover continuous 3D world states from sparse, asynchronous observations, POINT combines multimodal humanoid localization with physics-guided ball tracking, integrating proprioceptive motion, contact constraints, and bounce-aware trajectory re",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.36413",
+      "published_at": "2026-11-26T17:14:33Z",
+      "updated_at": "2026-11-26T17:14:33Z",
+      "keyword_hits": 4,
+      "priority": 55.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.956,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.753,
+        "novelty_score": 1.208,
+        "recommendation": "must_read",
+        "latency_ms": 1069.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 86.36,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37799",
+      "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+      "authors": [
+        "Haihong Hao",
+        "Hui Zhu",
+        "Tingda Zhuang",
+        "Wenwen Luo",
+        "Chen Liang"
+      ],
+      "abstract": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking the conventional separation between navigation and manipulation. In this work, we revisit whole-body humanoid navigation and present HumiAct, a unified framework that couples a high-level reasoning pla",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37799",
+      "published_at": "2026-11-27T17:32:59Z",
+      "updated_at": "2026-11-27T17:32:59Z",
+      "keyword_hits": 4,
+      "priority": 55.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9643,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.937,
+        "novelty_score": 1.077,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1495.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 74.727,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37854",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "authors": [
+        "Cao Zhuo",
+        "Zhang Yingsheng",
+        "Qi Zekun",
+        "Chen Xuchuan",
+        "Li Zekai"
+      ],
+      "abstract": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introducing language and vision. We present ALV, a progressive framework that learns Action, Language, and Vision in this order. First, we construct an execution-grounded action space from tracker-verified m",
+      "sources": [
+        "huggingface",
+        "arxiv_cs.RO",
+        "arxiv_cs.AI",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37854",
+      "published_at": "2026-11-27T00:00:00.000Z",
+      "keyword_hits": 2,
+      "updated_at": "2026-11-27T18:11:25Z",
+      "priority": 65.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9337,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.45,
+        "novelty_score": 1.12,
+        "recommendation": "highly_relevant",
+        "latency_ms": 783.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 74.148,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37955",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "authors": [
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
+        "Yining Hong",
+        "Leonidas Guibas"
+      ],
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observations. To address these challenges, we propose BeliefAct, an LLM-based planning framework that identifi",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37955",
+      "published_at": "2026-11-27T18:59:52Z",
+      "updated_at": "2026-11-27T18:59:52Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9474,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.499,
+        "novelty_score": 1.053,
+        "recommendation": "highly_relevant",
+        "latency_ms": 795.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 73.691,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35929",
+      "title": "Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning",
+      "authors": [
+        "Flroian Voigt",
+        "Sami Haddadin"
+      ],
+      "abstract": "A central question in embodied intelligence is what physical structure must be represented for a learning system to acquire reliable real-world skills. We study this question through a two-year investigation of 22 contact-rich insertion tasks involving connectors, sockets, keys and plugs, with tolerances from below 1 mm to the micrometre level and physical effects including pressure, deformation, interference fit, clamping and friction. We evaluate learning architectures with increasing model knowledge, from model-informed Proximal Policy Optimisation (PPO) and Soft Actor-Critic (SAC) to a ful",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35929",
+      "published_at": "2026-11-26T11:20:47Z",
+      "updated_at": "2026-11-26T11:20:47Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9391,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.869,
+        "novelty_score": 1.064,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1501.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 73.524,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35954",
+      "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+      "authors": [
+        "Zhenyu Wei",
+        "Haoyang Luo",
+        "Chixuan Zhang",
+        "Guo Chen",
+        "Suting Ni"
+      ],
+      "abstract": "Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across diverse spatial layouts and long-horizon activities. To improve physical consistency, we introduce a tactile-gui",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.35954",
+      "published_at": "2026-11-26T11:44:18Z",
+      "updated_at": "2026-11-26T11:44:18Z",
+      "keyword_hits": 3,
+      "priority": 45.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9492,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.465,
+        "novelty_score": 0.999,
+        "recommendation": "highly_relevant",
+        "latency_ms": 806.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.953,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37700",
+      "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+      "authors": [
+        "Haifeng Zhang",
+        "Yuchen Wang",
+        "Yuchen Bian",
+        "Ningze Qi",
+        "Shengze Xu"
+      ],
+      "abstract": "Embodied AI is moving toward long-horizon loco-manipulation and large-scale pretraining, yet such data are costly to collect on real robots, which calls for generating whole-home scenes and trajectories automatically in simulation. We present RoboHome, a whole-home simulation scene and data generation framework for embodied long-horizon loco-manipulation. Scene generation is constrained by robot loco-manipulation affordance: on real floorplans, it performs floorplan selection, room pre-layout, and joint asset-pose search, keeping assets at their original dimensions and checking robot traversal",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37700",
+      "published_at": "2026-11-27T16:22:29Z",
+      "updated_at": "2026-11-27T16:22:29Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9446,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.648,
+        "novelty_score": 1.008,
+        "recommendation": "highly_relevant",
+        "latency_ms": 997.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.904,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36564",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "authors": [
+        "Weichen Fan",
+        "Kairui Hu",
+        "Haiwen Diao",
+        "Siyuan Hu",
+        "Ziyi Wang"
+      ],
+      "abstract": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Policies and human teleoperation each generate a single action whose validity is found only by running it on the robot. We argue for the opposite order: first define all valid actions, then choose one. We introduce LEAP (Lean-as-Policy), in which a language-model agent writes the feasible set of a task as a Lean 4 action family over a shared library of physical laws, separating goal, physics and embo",
+      "sources": [
+        "huggingface",
+        "arxiv_cs.RO",
+        "arxiv_cs.CV",
+        "arxiv_keyword"
+      ],
+      "url": "https://arxiv.org/abs/2611.36564",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "keyword_hits": 2,
+      "updated_at": "2026-11-26T18:59:12Z",
+      "priority": 65.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9206,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.708,
+        "novelty_score": 1.06,
+        "recommendation": "highly_relevant",
+        "latency_ms": 784.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.72399999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36260",
+      "title": "HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA",
+      "authors": [
+        "Guanyu Cai",
+        "Zheng Cao",
+        "Quanbao Lin",
+        "Tengjie Zhu",
+        "Guanzhu Ren"
+      ],
+      "abstract": "Scaling humanoid loco-manipulation requires diverse demonstrations of whole-body interaction. However, reliance on human motion demonstrations or per-trajectory engineering remains a major bottleneck to scaling up data generation. We introduce HuScale, a pipeline for scalable task-level data generation and humanoid loco-manipulation with KeypointVLA. For data generation, reusable atomic skills are calibrated through object-centric keypoint poses specified at keyframes by human operators or GPT6 Astra. HuScale then composes these skills into whole-body reference sequences. A shared whole-body t",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36260",
+      "published_at": "2026-11-26T15:36:46Z",
+      "updated_at": "2026-11-26T15:36:46Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9358,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.658,
+        "novelty_score": 0.986,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1659.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.22200000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36906",
+      "title": "PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces",
+      "authors": [
+        "Amir Hossain Raj",
+        "Dibyendu Das",
+        "Harsh Rangwala",
+        "Xuesu Xiao"
+      ],
+      "abstract": "While humanoid robots can walk, carry, and manipulate on their own, many everyday objects, from ladders to dining tables, can be too large for one robot to transport alone and require two to work as a team. In this paper, we develop a learning framework for vision-based cooperative transport, allowing two humanoid robots to carry long and large objects through confined passages. Our approach treats the two robots as a single system built around the load they share: their views are fused in a frame attached to the load, and one policy plans its motion together with both carriers. A unified trai",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36906",
+      "published_at": "2026-11-27T05:09:01Z",
+      "updated_at": "2026-11-27T05:09:01Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.96,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.721,
+        "novelty_score": 0.92,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1383.8,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.2,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "authors": [
+        "Yiyan Ji",
+        "Ziteng Feng",
+        "Jiayi Tian",
+        "Qianqian Xie",
+        "wang jingbo"
+      ],
+      "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task pl",
+      "sources": [
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.36464",
+      "published_at": "2026-11-26T17:49:31Z",
+      "updated_at": "2026-11-26T17:49:31Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9427,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.518,
+        "novelty_score": 0.961,
+        "recommendation": "highly_relevant",
+        "latency_ms": 788.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 72.12299999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37888",
+      "title": "Localization Is Sufficient for GPS-Denied Aerial Navigation",
+      "authors": [
+        "Rukai Gao",
+        "Michael Lanier",
+        "Eric Xing",
+        "Nathan Jacobs"
+      ],
+      "abstract": "Zero-shot visual place recognition against georeferenced aerial imagery supports accurate GPS-denied UAV position estimation without task-specific training, but existing results rely on prescribed flight paths, inertial odometry, and maps that describe the current scene. We study what happen when the loop is closed: a UAV released at an unknown position must reach a known goal using only sequential observations and a pre-acquired reference map, with no route, no inertial odometry in the localization chain, and no training. We formalize this setting as a continuous POMDP and prove a finite-samp",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37888",
+      "published_at": "2026-11-27T18:37:15Z",
+      "updated_at": "2026-11-27T18:37:15Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8646,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.566,
+        "novelty_score": 1.152,
+        "recommendation": "highly_relevant",
+        "latency_ms": 799.4,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.864,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35808",
+      "title": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+      "authors": [
+        "Yibo Xia",
+        "Rui Li",
+        "RongSheng Qu",
+        "Weixin Li",
+        "Yunhong Wang"
+      ],
+      "abstract": "Human--humanoid collaborative carrying requires establishing contact for lifting, maintaining it during carrying, and releasing it after placing. Existing approaches either rely on model-based pipelines with hand-crafted subtasks and per-subtask contact constraints, or learn only lifting or carrying with pre-established robot--object contact. To enable lifting--carrying--placing behavior from an initially unheld object without hand-crafted subtasks, we propose COACT, a contact-guided motion tracking framework that learns a single policy from human--object--human demonstrations, with demonstrat",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.35808",
+      "published_at": "2026-11-26T09:28:20Z",
+      "updated_at": "2026-11-26T09:28:20Z",
+      "keyword_hits": 0,
+      "priority": 30.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9267,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.702,
+        "novelty_score": 0.978,
+        "recommendation": "highly_relevant",
+        "latency_ms": 933.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.738,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36418",
+      "title": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+      "authors": [
+        "Yifan Luo",
+        "Xin Wu",
+        "Xiancong Ren",
+        "Chenhui Deng",
+        "Huimin Ma"
+      ],
+      "abstract": "Collecting real-robot demonstrations across varied layouts and visual conditions is costly. Simulation can broaden this coverage, but discrepancies in geometry, contact dynamics, and appearance often hinder sim-to-real policy transfer.We introduce RoboExpand, an agentic Real2Sim2Real data engine that expands a single real-robot demonstration into diverse action trajectories and visual observations for policy learning. A reconstruction agent first replays the recorded actions and uses discrepancies in contact and object motion to refine the scene's geometry and physics. A trajectory generalizat",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.36418",
+      "published_at": "2026-11-26T17:17:20Z",
+      "updated_at": "2026-11-26T17:17:20Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8624,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.895,
+        "novelty_score": 1.127,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1004.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.40100000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35934",
+      "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+      "authors": [
+        "Hongwei Fan",
+        "Xinyu Wang",
+        "Chenbo Xin",
+        "Yuxuan Yao",
+        "Chengwei Zhang"
+      ],
+      "abstract": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observation gap between human egocentric views and multi-view robotic observations. To bridge this gap, we propose EgoMirror, a framework that converts egocentric human demonstrations into multi-view robot demonstrations. Our multi-view video generation model jointly generates head and wrist videos conditioned on shared 4D scene geometry, robot",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.35934",
+      "published_at": "2026-11-26T11:23:00Z",
+      "updated_at": "2026-11-26T11:23:00Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9254,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.586,
+        "novelty_score": 0.949,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1269.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.251,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35402",
+      "title": "Bio-Skin-Palm: An Open-Source Multimodal Tactile Sensor for the Palm of Dexterous Robotic Hands",
+      "authors": [
+        "Haoran Guo",
+        "Sicheng Xiong",
+        "Ruilin Zhang",
+        "Haoyang Wang",
+        "Chenxi Xiao"
+      ],
+      "abstract": "Tactile sensing is critical for dexterous manipulation, yet most robotic hands remain largely fingertip-centric, leaving the palm, the hand's largest continuous interaction surface, unsensed. Our insight is that palm sensing should complement rather than replicate fingertip sensing by providing multimodal perception throughout the interaction lifecycle: pre-contact, contact, and post-contact. We present Bio-Skin-Palm, an open-source, cost-effective multimodal palm sensor for dexterous hands. Its 5.1 mm thick layered structure integrates four sensing modalities: fifteen single-axis Hall channel",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35402",
+      "published_at": "2026-11-26T01:45:26Z",
+      "updated_at": "2026-11-26T01:45:26Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8879,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.914,
+        "novelty_score": 1.047,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1010.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.221,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36926",
+      "title": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+      "authors": [
+        "Hui Liu",
+        "Fangqi Zhu",
+        "Junhao Li",
+        "Xiaoyi Pang",
+        "Huang Jiarui"
+      ],
+      "abstract": "Generative world models hold great promise for scalable robot policy evaluation and optimization in imagined environments. However, their pixel-level training objectives emphasize appearance, so rollouts often look realistic but mispredict the outcomes of actions, especially when errors unfold across multiple video chunks. We introduce GroundedDream, a post-training framework for video world models based on Physical Dynamics Alignment (PDA). Instead of comparing rollouts in pixel space, PDA learns a conditional critic in a predictive latent space that distinguishes the model's own multi-chunk ",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_keyword"
+      ],
+      "url": "https://arxiv.org/abs/2611.36926",
+      "published_at": "2026-11-27T05:39:05Z",
+      "updated_at": "2026-11-27T05:39:05Z",
+      "keyword_hits": 3,
+      "priority": 45.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9088,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.277,
+        "novelty_score": 0.991,
+        "recommendation": "highly_relevant",
+        "latency_ms": 808.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.21700000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36777",
+      "title": "Seeing Through the Feet: Vision-Supervised Proprioceptive Terrain Physics Under Occlusion",
+      "authors": [
+        "Fatemeh Alvankarian",
+        "Samarth Chopra",
+        "Juan Esteban Carlier Blanco",
+        "Owen M. Hoffman",
+        "Jianyu An"
+      ],
+      "abstract": "We present VisPro-Phys, a vision-supervised learning-based framework for estimating terrain physical properties from proprioceptive data to support outdoor navigation. This is motivated by the limitations of exteroceptive sensors to identify occluded terrain. We consider three terrain properties: static friction, stiffness, and geometric roughness. Rather than estimating precise physical property values, which would require costly ground-truth measurements across large-scale outdoor environments, we employ a vision-language model (VLM) to generate pseudo-ground-truth labels for physical proper",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.36777",
+      "published_at": "2026-11-27T01:28:36Z",
+      "updated_at": "2026-11-27T01:28:36Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.938,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.851,
+        "novelty_score": 0.902,
+        "recommendation": "highly_relevant",
+        "latency_ms": 795.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.05,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37300",
+      "title": "Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces",
+      "authors": [
+        "Qiyin Huang",
+        "Yijia Lei",
+        "Yue Wang",
+        "Lunwei Zhang",
+        "Yen Hang Zhou"
+      ],
+      "abstract": "Two-fingered in-hand object reorientation showcases robotic dexterity but requires real-time adaptation to dynamically changing external forces, such as gravity and contact forces. Among them, object-environment contact forces are particularly complex and variable. Existing methods often rely on explicit contact modeling or task-specific pre-training, limiting their applicability across diverse conditions. To address this, we propose a contact-agnostic reorientation strategy that operates without prior knowledge of object-environment contact mechanics. We introduce a novel action evaluation me",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37300",
+      "published_at": "2026-11-27T11:32:34Z",
+      "updated_at": "2026-11-27T11:32:34Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9019,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.952,
+        "novelty_score": 0.997,
+        "recommendation": "highly_relevant",
+        "latency_ms": 828.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 71.031,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37396",
+      "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
+      "authors": [
+        "Ningze Sun",
+        "Roya Firoozi"
+      ],
+      "abstract": "Bimanual manipulation requires two arms to divide roles over time, track task progress, and ground actions in a shared scene. Policies that map a joint observation to a joint action couple the two arms inside a single network, so neither agent can be perturbed or delayed on its own. We present CoDex, a bimanual diffusion policy under centralized training with decentralized execution. The two arms are separate diffusion policies acting on their own observations, coupled at execution through a communication channel. We introduce two modules that make this decomposition work: a semantic-kinematic",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.37396",
+      "published_at": "2026-11-27T13:00:33Z",
+      "updated_at": "2026-11-27T13:00:33Z",
+      "keyword_hits": 2,
+      "priority": 35.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8885,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.895,
+        "novelty_score": 1.024,
+        "recommendation": "highly_relevant",
+        "latency_ms": 785.4,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.9,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36684",
+      "title": "Latent Safety Filtering for Humanoid Locomotion Using Hamilton-Jacobi Reachability",
+      "authors": [
+        "Junyi Li"
+      ],
+      "abstract": "Safe locomotion remains a challenge for humanoid robots navigating environments with obstacles. Although learning-based locomotion controllers enable effective velocity tracking, they do not necessarily ensure navigation safety. This project develops a learning-based safety filtering framework to reduce collisions while maintaining the velocity-tracking capabilities of a nominal locomotion controller. The proposed safety filter maps visual observations and LiDAR point clouds and nominal velocity commands to safe ones. The filter is based on Hamilton-Jacobi reachability and is trained using act",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36684",
+      "published_at": "2026-11-26T22:05:22Z",
+      "updated_at": "2026-11-26T22:05:22Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9331,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.926,
+        "novelty_score": 0.899,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1373.7,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.809,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35867",
+      "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
+      "authors": [
+        "Xiangyang Liu",
+        "Haosong Peng",
+        "Sicheng Tian",
+        "Shuhan Zhao",
+        "Wenchao Xu"
+      ],
+      "abstract": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness. Large 3D vision foundation models can recover rich geometric priors directly from multi-view RGB observations, but their high computational cost precludes per-frame use in real-time control. We present GeoAlign, a spatial compression framework that distills the last-block features of VGGT into a lightweight, patch-aligned geometry tokenizer without additional 3D sensors. To integrate the resulting geometry tokens with 2D semantic features, we introduce Dual-Gated Cross",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35867",
+      "published_at": "2026-11-26T10:25:35Z",
+      "updated_at": "2026-11-26T10:25:35Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8988,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.889,
+        "novelty_score": 0.988,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1511.0,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.77199999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36849",
+      "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+      "authors": [
+        "Han Yin",
+        "Yining Hong",
+        "Jiageng Liu",
+        "Jieneng Chen",
+        "Ruohan Zhang"
+      ],
+      "abstract": "Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock. We introduce SpatialToM, a benchmark for embodied spatial theory of mind, where agents must reconstruct others' mental states from spatial perspectives, observation histories, and goal-directed actions. SpatialToM organizes 14 task types into three hierarchical tiers: (L0) Perception, reasoning about perspective and visibility; (L1) Cognition, attributing and integrating others' knowledge and beliefs; and (L2) Action,",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI",
+        "arxiv_cs.CV",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.36849",
+      "published_at": "2026-11-27T03:37:47Z",
+      "updated_at": "2026-11-27T03:37:47Z",
+      "keyword_hits": 1,
+      "priority": 55.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8786,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.194,
+        "novelty_score": 1.025,
+        "recommendation": "highly_relevant",
+        "latency_ms": 809.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.519,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37012",
+      "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+      "authors": [
+        "Fan Lu",
+        "Wentao Zhu",
+        "Kwan-Yee Lin",
+        "Wayne Wu",
+        "Yizhou Wang"
+      ],
+      "abstract": "The ability to simulate humanoid agents with human-like daily behavior is a crucial step toward developing intelligent robotic systems, as these systems are expected to operate and interact in human-centric environments. However, current humanoid agents in simulation environments typically emphasize either high-level reasoning or repeated low-level motion execution. As framed by the concept of embodied cognition, humanoid behavior simulation demands capturing the intricate interplay between internal cognitive states, external environments, and physically grounded motion behavior. In this work,",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37012",
+      "published_at": "2026-11-27T07:14:51Z",
+      "updated_at": "2026-11-27T07:14:51Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9223,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.652,
+        "novelty_score": 0.899,
+        "recommendation": "highly_relevant",
+        "latency_ms": 797.7,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.37700000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37555",
+      "title": "Integrated planning and control for obstacle-aware spill-free liquid transport",
+      "authors": [
+        "Rixin Wang",
+        "Wenlin Chen",
+        "Shuopeng Wang",
+        "Baolin Huang",
+        "Ying Zhang"
+      ],
+      "abstract": "Spill-free liquid transport in cluttered environments requires a robot to satisfy both environmental geometric constraints and spill-free task constraints. Unlike conventional fixed end-effector orientation constraints, the spill-free constraint is time-varying because the liquid response evolves during motion. To address this challenge, this paper presents an integrated planning and control framework. The planning module generates an end-effector reference trajectory according to the slosh-free condition, while the tracking controller applies null-space corrections to follow the reference mot",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37555",
+      "published_at": "2026-11-27T14:48:24Z",
+      "updated_at": "2026-11-27T14:48:24Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8899,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.89,
+        "novelty_score": 0.983,
+        "recommendation": "highly_relevant",
+        "latency_ms": 800.8,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.34100000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35623",
+      "title": "LocoSusp: Learning Virtual Suspension for Stable Wheeled-Legged Mobile Platforms",
+      "authors": [
+        "Yongen Zhao",
+        "Xuanli Zhao",
+        "Jinyu Gao",
+        "Wenzhi Lu",
+        "Bo Peng"
+      ],
+      "abstract": "Wheeled-legged robots have achieved impressive terrain traversal capabilities, yet practical applications as mobile platforms require more than merely passing through challenging terrains. Terrain-induced vibration, impact, and body oscillation can significantly degrade onboard sensing and payload usability. We propose LocoSusp, a terrain-adaptive active suspension framework that reinterprets wheeled-legged robots as stable mobile platforms. LocoSusp exploits the suspension-like degrees of freedom provided by variable leg support and body configuration, and decomposes locomotion into a stabili",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35623",
+      "published_at": "2026-11-26T06:34:01Z",
+      "updated_at": "2026-11-26T06:34:01Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9204,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.656,
+        "novelty_score": 0.899,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1553.8,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.301,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36161",
+      "title": "RoboField: Unstructured Scene Generation and Task-Adaptive Simulation",
+      "authors": [
+        "Yujia Xie",
+        "Pengjun Niu",
+        "Yimo Wang",
+        "Yubo Zhao",
+        "Lechen Ruan"
+      ],
+      "abstract": "Interactive unstructured scenes are essential for robotics, yet their generation and physical simulation remain particularly time-consuming. RoboField connects multimodal-model-guided scene planning, retrieval and on-demand generation of missing assets, and procedural synthesis to task-adaptive simulation through a shared scene representation. We construct ten environment categories with five visual configurations and use the generated scenes for robot interaction, navigation planning evaluation, and reinforcement learning-based navigation and motion-control training. We further assess task-ad",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36161",
+      "published_at": "2026-11-26T14:29:54Z",
+      "updated_at": "2026-11-26T14:29:54Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8618,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.861,
+        "novelty_score": 1.051,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1013.4,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.237,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37831",
+      "title": "Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning",
+      "authors": [
+        "Diego Williams",
+        "Elizabeth Peiros",
+        "Michael Owens",
+        "Soofyian Atar",
+        "Yuheng Zhi"
+      ],
+      "abstract": "Rolling and maneuvering patients is a critical task required in healthcare and in field medicine. While robots have demonstrated an ability to roll human-shaped objects, there has not yet been a work to define safe policies for realistic interactions. In this work, we developed a policy for safely rolling patients or injured persons with a realistic human model. The model includes mass, all major body joints, scalability, mass distribution, and inertia properties defined through biomechanics literature. Our policy properly constrains the desired motion of the human during the roll to protect t",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37831",
+      "published_at": "2026-11-27T17:54:47Z",
+      "updated_at": "2026-11-27T17:54:47Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9437,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.502,
+        "novelty_score": 0.831,
+        "recommendation": "highly_relevant",
+        "latency_ms": 800.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.213,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37248",
+      "title": "Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence",
+      "authors": [
+        "Huseyin Tugcan Dinc",
+        "Johannes Heidersberger",
+        "Christos Kyriazis",
+        "Tobias Wagner",
+        "Alexandre Frantz"
+      ],
+      "abstract": "Assembling a lunar base from Earth requires operation across a round-trip delay of around three seconds, making direct teleoperation demanding, while autonomy alone cannot handle all situations remotely. We present a unified Earth-to-Moon robotic manipulation framework that combines learning from demonstration, shared autonomy, and delayed direct teleoperation with passivity guaranty. We teach specific assembly skills in a delay-free lunar analog test environment using learning from demonstration and transfer the learned skills to the remote site through task parametrization, where the executi",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37248",
+      "published_at": "2026-11-27T10:56:36Z",
+      "updated_at": "2026-11-27T10:56:36Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8842,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.864,
+        "novelty_score": 0.985,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1354.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.143,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36101",
+      "title": "MoMa-MO: LLM-Guided Mobile Manipulation Among Movable Obstacles with Attribute-Grounded Obstacle Memory",
+      "authors": [
+        "Qijin Song",
+        "Weibang Bai"
+      ],
+      "abstract": "Mobile manipulation in cluttered environments often encounters blocked access to target objects or placement locations, leading to long detours or task failure. Pushing these obstacles offers an alternative, but choosing between pushing and taking a detour requires assessing whether the robot can move them. Semantic and geometric attributes provide initial cues, yet unobserved properties such as loading and friction can cause an apparently movable obstacle to resist pushing. To address this challenge, we introduce a large language model (LLM)-guided framework for Mobile Manipulation among Mova",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36101",
+      "published_at": "2026-11-26T13:48:31Z",
+      "updated_at": "2026-11-26T13:48:31Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9335,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.42,
+        "novelty_score": 0.852,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1521.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.12,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37053",
+      "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+      "authors": [
+        "Xueyuan Yang",
+        "Yuxi Wang",
+        "Ruizhe Chen",
+        "Zhenliang Zhang",
+        "Yujia Peng"
+      ],
+      "abstract": "Appropriate trust in human-robot collaboration depends on embodied agents' ability to assess their own performance accurately and communicate uncertainty reliably. The dynamic nature of embodied tasks and the uncertainty of execution outcomes require self-assessment throughout the entire execution process: agents must continually judge current progress, recognize the effects of individual actions, and update their expectations of the final outcome accordingly. We introduce EmbodiedMonitor, a benchmark for self-monitoring before, during, and after task execution. The benchmark spans 39 high-fid",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37053",
+      "published_at": "2026-11-27T08:13:49Z",
+      "updated_at": "2026-11-27T08:13:49Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.946,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.282,
+        "novelty_score": 0.814,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1010.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.05,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37173",
+      "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
+      "authors": [
+        "Ji Pei"
+      ],
+      "abstract": "World-action models (WAMs) predict future video together with actions, on the premise that a policy which imagines the future acts better. We test whether this foresight survives deployment, on a nine-stage bimanual routine with two 7-DoF arms and two 20-DoF hands, learned from 2,932 glove-teleoperated demonstrations. A flow-matching VLA and a video-diffusion WAM are trained on the same data with the same action space, served through the same interface and compared offline on held-out episodes. Deployment takes three things from the WAM. History: with the dense visual history it was trained on",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37173",
+      "published_at": "2026-11-27T10:07:05Z",
+      "updated_at": "2026-11-27T10:07:05Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9129,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.769,
+        "novelty_score": 0.902,
+        "recommendation": "highly_relevant",
+        "latency_ms": 909.7,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.046,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36201",
+      "title": "DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping",
+      "authors": [
+        "Zilong Xie",
+        "Jingyu Gong",
+        "Xin Tan",
+        "Zhizhong Zhang",
+        "Yanyun Qu"
+      ],
+      "abstract": "Next-Best-View (NBV) planning is widely adopted for robotic grasping in cluttered and occluded environments. However, existing methods typically assume that a single observation at an arbitrary camera-object distance is sufficient for accurate grasp prediction. This overlooks a critical factor: grasp perception quality is highly sensitive to viewing distance, and the optimal distance varies significantly across object categories and scales. To address this limitation, we propose DiNBV-Grasp, a real-time, distance-aware two-stage NBV framework. In Stage I, we distill a large vision-language mod",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36201",
+      "published_at": "2026-11-26T14:57:31Z",
+      "updated_at": "2026-11-26T14:57:31Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9043,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.951,
+        "novelty_score": 0.924,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1649.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 70.032,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37632",
+      "title": "LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening",
+      "authors": [
+        "Halid A. Kadi",
+        "John Oyekan",
+        "Kasim Terzic"
+      ],
+      "abstract": "Manipulating cloth is a grand challenge in robotics: its many degrees of freedom yield an enormous state-action space that makes learning-based control extremely difficult to train. We present a goal-conditioned recurrent state-space model (GC-RSSM) that learns the latent dynamics of pick-and-place garment manipulation. Unlike the velocity- and position-controlled settings in which latent world models are usually studied, high-level pick-and-place is quasi-static: consecutive observations are not temporally continuous, and each transition is a single large deformation. We first show that a lat",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37632",
+      "published_at": "2026-11-27T15:44:40Z",
+      "updated_at": "2026-11-27T15:44:40Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.882,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.898,
+        "novelty_score": 0.979,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1012.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.965,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37041",
+      "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+      "authors": [
+        "Shilin Ma",
+        "Mu Lin",
+        "Chubin Zhang",
+        "Deyi Zhu",
+        "Geyi Fan"
+      ],
+      "abstract": "Recent advances in agentic robots have demonstrated strong manipulation capabilities by integrating foundation models with low-level control policies. However, existing manipulation benchmarks predominantly evaluate agents through isolated task episodes, leaving their ability to leverage accumulated experience across successive tasks insufficiently explored. To bridge this gap, we introduce RoboMite, a benchmark for multi-round interdependent manipulation task evaluation, where later tasks depend on information acquired or generated during earlier tasks. Specifically, RoboMite encompasses four",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37041",
+      "published_at": "2026-11-27T08:05:25Z",
+      "updated_at": "2026-11-27T08:05:25Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9034,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.824,
+        "novelty_score": 0.92,
+        "recommendation": "highly_relevant",
+        "latency_ms": 796.7,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.93599999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37211",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "authors": [
+        "Christian Bianchi",
+        "Mehdi Amlal",
+        "Alessio Palma",
+        "Matteo Gioia",
+        "Edoardo Ensoli"
+      ],
+      "abstract": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a novel task composition. We introduce SPELL, a Skill-level Parameter Encoding framework for Long-horizon Learning that addresses this problem by composing task-specific adaptations directly in weight space. SPELL starts from LoRA experts trained on individual skills and learns a meta-network that, given ",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.37211",
+      "published_at": "2026-11-27T10:30:28Z",
+      "updated_at": "2026-11-27T10:30:28Z",
+      "keyword_hits": 1,
+      "priority": 40.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8519,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.823,
+        "novelty_score": 1.057,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1187.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.931,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35688",
+      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "authors": [
+        "Jangho Park",
+        "Beomsu Kim",
+        "Gihyun Kwon",
+        "Jong Chul Ye"
+      ],
+      "abstract": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it from the current observation without retraining. The remaining challenge is to maintain and efficiently query a compact representation of the growing visual history at bounded cost. We present MemJev, a high-level memory system built on an open-source vision-language variant of Jev, a decision-making model. We train it to keep the visual history in a fixed-size recurrent state, and it scores candi",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI",
+        "arxiv_cs.CV",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.35688",
+      "published_at": "2026-11-26T07:35:55Z",
+      "updated_at": "2026-11-26T07:35:55Z",
+      "keyword_hits": 0,
+      "priority": 45.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9249,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.425,
+        "novelty_score": 0.861,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1386.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.911,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36815",
+      "title": "SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models",
+      "authors": [
+        "Pengxiang Ding",
+        "Xuanxuan An",
+        "Kexian Yu",
+        "Haoying Wang",
+        "Minghui Lin"
+      ],
+      "abstract": "Vision-Language-Action (VLA) models have shown strong potential for language-conditioned robotic manipulation, but their reliance on 2D visual backbones limits precise reasoning about depth, spatial relations, and contact-rich actions. We propose SAGE-3D, a semantic-aware 3D VLA framework that aligns geometric structure with task semantics for instruction-conditioned action prediction. Motivated by representation analysis, our key insight is that effective 3D VLA policies require both transferable geometric cues and instruction-relevant semantic grounding: geometry should not be injected as an",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV",
+        "arxiv_keyword"
+      ],
+      "url": "https://arxiv.org/abs/2611.36815",
+      "published_at": "2026-11-27T02:38:51Z",
+      "updated_at": "2026-11-27T02:38:51Z",
+      "keyword_hits": 1,
+      "priority": 40.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8555,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.876,
+        "novelty_score": 1.045,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1810.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.895,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36786",
+      "title": "How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies",
+      "authors": [
+        "Chanho Lee"
+      ],
+      "abstract": "Vision-language-action (VLA) policies increasingly receive wrist wrench and contact signals in their state, yet a behavior-cloned policy given the full wrench can still fail to bind its behavior to it. On a real-robot suction picking task with a force-sensitive payload -- a hard contact-force limit, so that force must govern when the descent ends -- a naively fine-tuned VLA shows the familiar failure: the wrench in its state does not come to govern its behavior, and it presses on through contact until an external safety limit intervenes. We present a conditioning pathway that changes how force",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36786",
+      "published_at": "2026-11-27T01:52:20Z",
+      "updated_at": "2026-11-27T01:52:20Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9135,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.619,
+        "novelty_score": 0.89,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1380.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.89,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36868",
+      "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+      "authors": [
+        "Zeyu Wang",
+        "Xian Wang",
+        "Yuxuan Li",
+        "Pengbin Feng",
+        "Yuhang Yao"
+      ],
+      "abstract": "We study how a robot policy can keep improving over many rounds of practice with simulator success feedback, without costly new demonstrations. Existing self-training methods can improve policies from such feedback, but repeated practice alone does not guarantee continued progress. Each retained policy generates the next round's experience, while the training program determines how that experience is used; poor updates and ineffective programs can therefore hinder subsequent learning. We present a gated recursive self-improvement (RSI) framework for robot policies, in which a language model ad",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.36868",
+      "published_at": "2026-11-27T04:09:18Z",
+      "updated_at": "2026-11-27T04:09:18Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8698,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.438,
+        "novelty_score": 1.0,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1003.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.792,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36825",
+      "title": "GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation",
+      "authors": [
+        "Haozhi Cao",
+        "Yasuhiro Kato",
+        "Naoki Morihira",
+        "Akinobu Hayashi",
+        "Ziteng Cui"
+      ],
+      "abstract": "Skill-incremental robotic manipulation requires continuously acquiring new skills while preserving previously learned capabilities. A widely adopted paradigm formulates manipulation as keyframe-wise action prediction, where the policy predicts the next keyframe action from the current observation and instruction. Applying skill-incremental learning to such keyframe-based manipulation introduces a fundamental level mismatch: local keyframe supervision and replay provide limited explicit guidance for preserving the long-term semantics of complete skill execution. To address this discrepancy, we ",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36825",
+      "published_at": "2026-11-27T02:56:37Z",
+      "updated_at": "2026-11-27T02:56:37Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.921,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.876,
+        "novelty_score": 0.862,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1286.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.77000000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "authors": [
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
+        "Tao Kong",
+        "Hang Lai"
+      ],
+      "abstract": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before e",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.37941",
+      "published_at": "2026-11-27T18:58:09Z",
+      "updated_at": "2026-11-27T18:58:09Z",
+      "keyword_hits": 0,
+      "priority": 30.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8587,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.545,
+        "novelty_score": 1.024,
+        "recommendation": "highly_relevant",
+        "latency_ms": 790.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.708,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35752",
+      "title": "Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model",
+      "authors": [
+        "Zikun Zhuang",
+        "Ming Lei",
+        "Jun Wang",
+        "Malin Wang",
+        "Zhiyun Lin"
+      ],
+      "abstract": "Humanoid behavior foundation models (BFMs) provide coordinated whole-body behavior, but terrain-independent references can prescribe contacts that are incompatible with the current scene. We present Perceptive SONIC, a perceptive joint-action residual framework that reuses off-the-shelf SONIC. This avoids both constructing paired raw/terrain-adapted motion datasets and training an additional tracking prior. A privileged residual teacher retrieves spatial terrain features through separate foot queries and gated cross-attention. Reference-contact annotations supervise stance support and penalize",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35752",
+      "published_at": "2026-11-26T08:28:56Z",
+      "updated_at": "2026-11-26T08:28:56Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9032,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.543,
+        "novelty_score": 0.897,
+        "recommendation": "highly_relevant",
+        "latency_ms": 831.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.583,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36256",
+      "title": "PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies",
+      "authors": [
+        "Ta Khanh Ly",
+        "Dung D Le"
+      ],
+      "abstract": "Task-success rates rank Vision-Language-Action (VLA) policies, but a single end-to-end score cannot explain where one policy gains an advantage over another during physical interaction. We introduce PACE-Bench, an interaction-centric evaluation framework that maps closed-loop VLA execution into physically meaningful stages: APPROACH, CONTACT, GRASP, STABLE HOLD, and GOAL COMPLETION. Using evaluator-only simulator state, PACE-Bench supports capability profiling, cross-model capability comparison, stage-wise failure attribution, and matched performance-gap attribution, which decomposes an observ",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36256",
+      "published_at": "2026-11-26T15:34:55Z",
+      "updated_at": "2026-11-26T15:34:55Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8917,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.731,
+        "novelty_score": 0.924,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1382.0,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.52799999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36051",
+      "title": "GazeSplat: Binding Instantaneous Gaze to Persistent Object Instances for Out-of-View Mobile Manipulation",
+      "authors": [
+        "Changyu Liu",
+        "Qijin Song",
+        "Jingya Wang",
+        "Weibang Bai"
+      ],
+      "abstract": "Grounding ambiguous references such as ``bring me this one'' is challenging when similar objects are present and the target lies outside the robot's view. We present GazeSplat, a gaze--speech mobile manipulation framework that binds user gaze to persistent object instances in a shared metric 3D Gaussian Splatting map. The proposed gaze cone, with its width informed by eye-tracker calibration, aggregates angularly weighted rendered surface evidence to select instances and reject weakly supported bindings. Word-level temporal alignment associates these bindings with spoken references. The result",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36051",
+      "published_at": "2026-11-26T13:09:18Z",
+      "updated_at": "2026-11-26T13:09:18Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.886,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.804,
+        "novelty_score": 0.935,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1519.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.465,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36784",
+      "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+      "authors": [
+        "Rui Li",
+        "Zixuan Hu",
+        "Fucheng Cai",
+        "Chenxi Li",
+        "Zhangrui Zhao"
+      ],
+      "abstract": "AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulation a practical alternative. Existing simulation assets, however, primarily target household settings and lack realistic instrument behavior. To address this critical gap, we present SciGenesis, a library of 500 high-quality scientific instrument assets across five disciplines: general laboratory wor",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.36784",
+      "published_at": "2026-11-27T01:49:47Z",
+      "updated_at": "2026-11-27T01:49:47Z",
+      "keyword_hits": 4,
+      "priority": 55.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8615,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.707,
+        "novelty_score": 1.0,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1276.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.46000000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36195",
+      "title": "DexGO: Dexterous Grasp Transition with Object Relocation",
+      "authors": [
+        "Jiaxin Li",
+        "Hui Zhang",
+        "Mark Zander",
+        "Mirko Meboldt"
+      ],
+      "abstract": "Different tasks require an object to be held in different ways. Humans therefore often adjust their grasp while moving an object into place. Motivated by this, we study grasp transition with object relocation: given a target grasp and a desired object world pose, the hand must transition from its initial grasp to the target grasp while relocating the object to the specified pose. This problem is challenging because the goals specify only the final state without intermediate guidance, and their complexity varies widely, from minor in-hand adjustments to grasp type changes coupled with long-dist",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.36195",
+      "published_at": "2026-11-26T14:53:21Z",
+      "updated_at": "2026-11-26T14:53:21Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8873,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.969,
+        "novelty_score": 0.931,
+        "recommendation": "highly_relevant",
+        "latency_ms": 6163.5,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.457,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37870",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "authors": [
+        "Abdullah Ali Sivas",
+        "Peter Cho-Ho Lam",
+        "Zirui Zhou",
+        "Yong Zhang"
+      ],
+      "abstract": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from scratch on the LIBERO corpus, our 9.9M parameter policy, Parvulus, achieves a 90-92\\% success rate. It operates at $>100\\,\\text{Hz}$ with $<10\\,\\text{ms}$ latency. By matching models over $100\\times$ ",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37870",
+      "published_at": "2026-11-27T18:24:59Z",
+      "updated_at": "2026-11-27T18:24:59Z",
+      "keyword_hits": 2,
+      "priority": 35.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8771,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.695,
+        "novelty_score": 0.953,
+        "recommendation": "highly_relevant",
+        "latency_ms": 785.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.379,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35826",
+      "title": "Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot",
+      "authors": [
+        "Junyao He",
+        "Zaide Zhang"
+      ],
+      "abstract": "Inspection robots commonly mount their RGB-D cameras on an articulated head while the LiDAR remains fixed to the chassis, so a single rigid extrinsic between the two sensors is valid only at the joint configuration in which it was measured. In this paper, we present Robot View, a mapping and inspection system for the XR2 wheeled humanoid that maintains a persistent RGB-D and LiDAR map across viewer restarts. The camera-LiDAR mount is estimated at a reference posture from a planar checkerboard with a known outer boundary, using residuals on both the board plane and its measured outline; the sys",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35826",
+      "published_at": "2026-11-26T09:44:28Z",
+      "updated_at": "2026-11-26T09:44:28Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9356,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.792,
+        "novelty_score": 0.792,
+        "recommendation": "highly_relevant",
+        "latency_ms": 808.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.304,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37673",
+      "title": "Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation",
+      "authors": [
+        "Yina Jian"
+      ],
+      "abstract": "Spatial intelligence in a robot team depends on whether evidence from one viewpoint can guide another robot's actions. In functional cooperation, robots have different observations, capabilities, costs, and beliefs, and no fixed cooperative sequence is supplied. We ask whether functionally heterogeneous foundation-model agents can construct, revise, and exploit complementary spatial, behavioral, and action-consequence beliefs to self-organize in unseen environments. An overhead observer may see a target but cannot move it, while mobile teammates can pick, push, throw, catch, or transport, yet ",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37673",
+      "published_at": "2026-11-27T16:08:28Z",
+      "updated_at": "2026-11-27T16:08:28Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8849,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.67,
+        "novelty_score": 0.926,
+        "recommendation": "highly_relevant",
+        "latency_ms": 934.3,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.286,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.35591",
+      "title": "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation",
+      "authors": [
+        "Hu Fu",
+        "Junjie Huang",
+        "Fang Li",
+        "Zhixiang Duan",
+        "Teng Chen"
+      ],
+      "abstract": "Vision-language-action models inherit visual-semantic knowledge from pretrained vision-language models, yet remain vulnerable to distribution shifts in observations, instructions, and manipulation conditions. A key limitation is that pretrained VLMs lack explicit spatial awareness required for manipulation. Recent methods mitigate this limitation by aligning VLA representations with geometric teacher features. However, directly injecting such supervision into shared visual representations may severely interfere with the visual-semantic priors inherited from pretraining. Moreover, static spatia",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_keyword"
+      ],
+      "url": "https://arxiv.org/abs/2611.35591",
+      "published_at": "2026-11-26T05:51:57Z",
+      "updated_at": "2026-11-26T05:51:57Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8822,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.534,
+        "novelty_score": 0.933,
+        "recommendation": "highly_relevant",
+        "latency_ms": 8533.0,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.283,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37622",
+      "title": "PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching",
+      "authors": [
+        "Jiahui Zhang",
+        "Zeren Luo",
+        "Yimin Han",
+        "Yeke Chen",
+        "Shihao Dong"
+      ],
+      "abstract": "Adversarial imitation learning enables agents to acquire skills from expert demonstrations, but early discriminator saturation can leave policies with uninformative rewards. We introduce Parallel-Policy Distribution Matching (PDM), a multi-task reinforcement learning framework with separate tracking and downstream policies. Both policies are trained concurrently from scratch with distinct tracking and task objectives. The tracking policy follows reference motions and generates physically feasible trajectories online. Stochastic rollouts from both policies provide samples for discriminator trai",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37622",
+      "published_at": "2026-11-27T15:37:59Z",
+      "updated_at": "2026-11-27T15:37:59Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8812,
+        "primary_category": "locomotion_humanoid",
+        "category_confidence": 0.807,
+        "novelty_score": 0.935,
+        "recommendation": "highly_relevant",
+        "latency_ms": 958.0,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.273,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36124",
+      "title": "Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning",
+      "authors": [
+        "Ikumi Numaya",
+        "Reina Akama",
+        "Kise Yoshida",
+        "Yuka Saito",
+        "Sumika Tsuda"
+      ],
+      "abstract": "General-purpose embodied AI systems are increasingly expected to interpret multimodal instructions and perform fine-grained physical tasks. However, many manipulation benchmarks provide limited support for jointly evaluating procedural correctness, local geometric sensitivity, and human-guided correction. We propose origami as a benchmark based on real images for procedural state-transition reasoning. Origami requires precise operations such as tucking, inserting, reversing, and folding overlapping layers, making it a focused domain for studying physical state transitions. We introduce Origami",
+      "sources": [
+        "arxiv_cs.AI",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.36124",
+      "published_at": "2026-11-26T14:06:54Z",
+      "updated_at": "2026-11-26T14:06:54Z",
+      "keyword_hits": 1,
+      "priority": 25.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8962,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.756,
+        "novelty_score": 0.894,
+        "recommendation": "highly_relevant",
+        "latency_ms": 798.6,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.258,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37013",
+      "title": "Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation",
+      "authors": [
+        "Jingwei Zhang",
+        "Xiangrong Sun",
+        "Lu Zhang",
+        "Zhi-yong Liu"
+      ],
+      "abstract": "Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge. Our experiments reveal that model success rates drop sharply as task length increases; we hypothesize that as execution unfolds, both task progress and cross-stage dependencies become obscured, posing challenges that current end-to-end approaches have yet to resolve. Based on this observation, we first identify two interrelated bottlenecks in coordinating the different stages of a task: (1) \"When to switch\": verifying both current-stage completion and next-stage readiness withou",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37013",
+      "published_at": "2026-11-27T07:16:01Z",
+      "updated_at": "2026-11-27T07:16:01Z",
+      "keyword_hits": 1,
+      "priority": 10.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8603,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.822,
+        "novelty_score": 0.983,
+        "recommendation": "highly_relevant",
+        "latency_ms": 791.9,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.157,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36447",
+      "title": "Transformer-Guided Short-Horizon Predictive Control for Multirotor Landing on Moving Offshore Decks: Computation and Terminal Feasibility",
+      "authors": [
+        "Athanasios Zeris"
+      ],
+      "abstract": "Landing a multirotor drone on a moving offshore deck requires tracking a moving target while respecting vehicle dynamics and actuator limits. This study evaluates model predictive control (MPC) implemented by sequential convex programming (SCP), with Haar-basis control corrections and Transformer- generated initial guesses. Full-horizon and short-decision-horizon controllers are compared under common terminal position and relative-velocity criteria. The shorter formulation reduces computation time but decreases the number of cases satisfying the prescribed terminal position and velocity requir",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.36447",
+      "published_at": "2026-11-26T17:35:17Z",
+      "updated_at": "2026-11-26T17:35:17Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9139,
+        "primary_category": "simulation_sim2real",
+        "category_confidence": 0.166,
+        "novelty_score": 0.84,
+        "recommendation": "highly_relevant",
+        "latency_ms": 799.4,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.156,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37676",
+      "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+      "authors": [
+        "Hanjun Yoo",
+        "Kelvin Li",
+        "Kian Hosseinkhani",
+        "Kaito Suzuki",
+        "Youngwoon Lee"
+      ],
+      "abstract": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment. Inspired by how coaches rally with players to expose weaknesses and teach new skills, we introduce RALLY, a harness-agnostic framework that structures policy refinement as a two-player gam",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2611.37676",
+      "published_at": "2026-11-27T16:10:02Z",
+      "updated_at": "2026-11-27T16:10:02Z",
+      "keyword_hits": 0,
+      "priority": 15.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8768,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.823,
+        "novelty_score": 0.934,
+        "recommendation": "highly_relevant",
+        "latency_ms": 796.1,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 69.08200000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36143",
+      "title": "Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs",
+      "authors": [
+        "Simon Won-Jin Kim",
+        "Hyung-Soon Park"
+      ],
+      "abstract": "Vision-language-action (VLA) models rely on cameras, so they need another sensing modality when the camera images carry no useful information. For example, a camera-only VLA cannot locate an object in complete darkness. In-hand time-of-flight (ToF) proximity sensors, which measure distance by timing how long infrared light takes to bounce off the target object and return, could fill this gap. To our knowledge, however, no VLA has yet used in-hand ToF proximity sensing together with vision. We integrate ToF proximity sensing into the $π_{0.5}$ VLA model and call the result the vision-proximity-",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.36143",
+      "published_at": "2026-11-26T14:19:52Z",
+      "updated_at": "2026-11-26T14:19:52Z",
+      "keyword_hits": 2,
+      "priority": 35.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8721,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.368,
+        "novelty_score": 0.938,
+        "recommendation": "highly_relevant",
+        "latency_ms": 790.0,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 68.95400000000001,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.36715",
+      "title": "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies",
+      "authors": [
+        "Hongze Fu",
+        "Shaolong Li",
+        "Byeongju Woo",
+        "Yunhao Luo",
+        "Yinpei Dai"
+      ],
+      "abstract": "Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled instants, and denser sampling raises the computational cost with every added frame. We introduce MotionMEM, which augments the frame memory with self-supervised motion tokens that record the changes between the sampled frames. A motion encoder, built on a frozen video VAE, summarizes each completed window of video into a single token. It ",
+      "sources": [
+        "arxiv_cs.RO",
+        "arxiv_cs.CV"
+      ],
+      "url": "https://arxiv.org/abs/2611.36715",
+      "published_at": "2026-11-26T23:01:54Z",
+      "updated_at": "2026-11-26T23:01:54Z",
+      "keyword_hits": 2,
+      "priority": 35.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.8792,
+        "primary_category": "vla_foundation_model",
+        "category_confidence": 0.459,
+        "novelty_score": 0.919,
+        "recommendation": "highly_relevant",
+        "latency_ms": 794.4,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 68.953,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37034",
+      "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+      "authors": [
+        "Wen Xiao",
+        "Shihao Zhou",
+        "Jian Qiao",
+        "Wenyuan Sheng",
+        "Feng Yan"
+      ],
+      "abstract": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored. We first build Tactile Simple Baseline from existing designs as a reference policy with both tactile history and within-chunk residual feedback. To address how to correct, we extract correction targets from disagreements between overlapping successive plans without additional data collection. From these targets, Replanning-Disagreement Distillation (RD) trains a lightweight head for execution-time re",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37034",
+      "published_at": "2026-11-27T08:00:28Z",
+      "updated_at": "2026-11-27T08:00:28Z",
+      "keyword_hits": 2,
+      "priority": 20.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.9027,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.857,
+        "novelty_score": 0.855,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1360.2,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 68.93299999999999,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    },
+    {
+      "id": "2611.37232",
+      "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+      "authors": [
+        "Yijia Lei",
+        "Qiyin Huang",
+        "Tiemin Li",
+        "Yao Jiang"
+      ],
+      "abstract": "Precision peg-in-hole assembly under sub-millimeter clearances is highly susceptible to jamming, where commanded hand motion progressively loses effective transmission into actual peg insertion. We formulate jamming prevention as online regulation of motion transmission. From bilateral in-hand tactile fields, we construct a simple low-dimensional force--position coupled tactile cue whose components capture directional contact deviation and the associated moment tendency. These cues directly serve as tactile control coordinates: their signs determine lateral correction directions, while their a",
+      "sources": [
+        "arxiv_cs.RO"
+      ],
+      "url": "https://arxiv.org/abs/2611.37232",
+      "published_at": "2026-11-27T10:47:39Z",
+      "updated_at": "2026-11-27T10:47:39Z",
+      "keyword_hits": 0,
+      "priority": 0.0,
+      "decision": {
+        "provider": "clef",
+        "relevance_prob": 0.877,
+        "primary_category": "robot_manipulation",
+        "category_confidence": 0.931,
+        "novelty_score": 0.923,
+        "recommendation": "highly_relevant",
+        "latency_ms": 1124.9,
+        "model": "clef-flash",
+        "endpoint": "https://clef.create360.ai/v1/systemone"
+      },
+      "decision_score": 68.925,
+      "first_seen_at": "2026-11-30T11:26:04.354275Z"
+    }
+  ]
+}
