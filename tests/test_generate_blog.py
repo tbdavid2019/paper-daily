@@ -63,6 +63,17 @@ class GenerateBlogTest(unittest.TestCase):
         self.assertIn("## Idea Sparks", completed)
         self.assertIn("資料未提供", completed)
 
+    def test_build_messages_enforces_taiwan_zh_and_engineering_angle(self):
+        messages = generate_blog.build_messages(
+            {"date": "2026-12-23", "topic": "embodied_ai", "stats": {}},
+            {"profile_name": "Test", "report": {"language": "auto"}},
+            {"name": "Embodied Intelligence", "description": "desc"},
+            [{"id": "2612.00001", "title": "Paper", "abstract": "Abs"}],
+        )
+        system_prompt = messages[0]["content"]
+        self.assertIn("臺灣繁體中文", system_prompt)
+        self.assertIn("工程落地與商業切入點", system_prompt)
+
 
 if __name__ == "__main__":
     unittest.main()

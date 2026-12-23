@@ -35,10 +35,11 @@ title: 文章總覽
 
 <section class="post-grid">
   {% for post in site.posts %}
+    {% assign preview = post.content | replace: '</h2>', ' ' | replace: '</li>', ' · ' | strip_html | strip_newlines | normalize_whitespace | remove_first: '今日概況' | strip | truncate: 170 %}
     <article class="post-card">
       <p class="eyebrow">{{ post.date | date: "%Y.%m.%d" }} · {{ post.topic }}</p>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 180 }}</p>
+      <p>{{ preview }}</p>
       <a class="read-link" href="{{ post.url | relative_url }}">閱讀報告 <span>↗</span></a>
     </article>
   {% else %}
