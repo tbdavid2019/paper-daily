@@ -2,6 +2,14 @@
 
 本檔案記錄 Daily Paper Scout 的重要變更。
 
+## 2026-12-23
+
+### 首頁摘要擷取修正與臺灣繁體中文／工程落地視角強化
+
+- 修正 `index.md` 首頁卡片摘要原本依賴 Jekyll `post.excerpt` 而只顯示「今日概況」標題的問題，改從 `post.content` 清理後擷取實質研究概況預覽。
+- 更新 `scripts/generate_blog.py` 系統提示詞：明確規範全程使用臺灣繁體中文慣用語（避免簡體或中國大陸用語），並在 `Must-Read` 與 `Idea Sparks` 納入工程落地與商業切入點分析。
+- 補齊 `tests/test_generate_blog.py` 單元測試驗證提示詞規範。
+
 ## 2026-08-20
 
 ### LLM 研究摘要 Blog
