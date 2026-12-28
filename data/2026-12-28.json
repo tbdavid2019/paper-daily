@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "topic": "embodied_ai",
+  "crawled_at": "2026-12-28T09:38:11.978679Z",
+  "stats": {
+    "sources": {
+      "huggingface": 100,
+      "arxiv_cs.RO": 70,
+      "arxiv_cs.AI": 173,
+      "arxiv_cs.CV": 132,
+      "arxiv_cs.LG": 129,
+      "arxiv_cs.SY": 0,
+      "arxiv_keyword": 6,
+      "paperswithcode": 0,
+      "alphaxiv": 0
+    },
+    "total_crawled": 610,
+    "after_dedup": 490,
+    "window_start": "2026-12-24",
+    "window_candidates": 416,
+    "already_seen": 414,
+    "new_candidates": 2,
+    "selected_papers": 0,
+    "decision_evaluated": 0,
+    "decision_accepted": 0,
+    "missing_published_at": 0,
+    "keyword_matched": 0
+  },
+  "papers": []
+}
