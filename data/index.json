@@ -1,6 +1,14 @@
 {
-  "latest": "2026-12-29",
+  "latest": "2026-12-30",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "topic": "embodied_ai",
+      "file": "2026-12-30.json",
+      "total_papers": 60,
+      "keyword_matched": 60,
+      "crawled_at": "2026-12-30T09:12:32.148355Z"
+    },
     {
       "date": "2026-12-29",
       "topic": "embodied_ai",
